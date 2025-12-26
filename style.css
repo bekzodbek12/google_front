@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Moon+Dance&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box ;
+    text-decoration: none;
+    list-style: none;
+}
+body {
+    padding: 0 150px;
+}
+h1 {
+    font-family: "Moon Dance", serif;
+    font-weight: 400+500;
+}
+p{
+    color: crimson;
+    font-size: 25px;
+    
+}
